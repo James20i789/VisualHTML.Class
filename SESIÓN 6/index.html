@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> DEMO-PRO </title>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-info fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <main class="flex-fill container" style="margin-top: 70px;">
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmZuCZT5dLkBPwPZB9U-I1WUSxtkWys_pP815I_jL_v0eTOYD"
+            class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmZuCZT5dLkBPwPZB9U-I1WUSxtkWys_pP815I_jL_v0eTOYD"
+            class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjmZuCZT5dLkBPwPZB9U-I1WUSxtkWys_pP815I_jL_v0eTOYD"
+            class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- FORMS - SECTION 01-->
+    <section class="mt-5 mb-5">
+      <div class="container">
+        <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
+          <div class="col-sm-4 col-md-4">
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title text-center">
+                  <h1> REGISTRO DE USUARIO </h1>
+                </div>
+              </div>
+              <div class="card-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                  </div>
+                  <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-4 col-md-4">
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title text-center">
+                  <h1> REGISTRO DE USUARIO</h1>
+                </div>
+              </div>
+              <div class="card-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                  </div>
+                  <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-4 col-md-4">
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title text-center">
+                  <h1> REGISTRO DE USUARIO </h1>
+                </div>
+              </div>
+              <div class="card-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                  </div>
+                  <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+
+    </section>
+    <!-- FORMS - SECTION 02-->
+    <section class="mt-5 mb-5">
+      <div class="table-responsive">
+        <table id="tablaEjemplo" class="table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">First</th>
+              <th scope="col">Last</th>
+              <th scope="col">Handle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>James</td>
+              <td>Rios</td>
+              <td>@jrs</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>Steeward</td>
+              <td>López</td>
+              <td>@sls</td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>Priscila</td>
+              <td>Rios</td>
+              <td>@prs</td>
+            </tr>
+            <tr>
+              <th scope="row">4</th>
+              <td>Pierina</td>
+              <td>Chiroque</td>
+              <td>@pcs</td>
+            </tr>
+            
+            <tr>
+              <th scope="row">5</th>
+              <td>Gabriel</td>
+              <td>Gómez</td>
+              <td>@ggs</td>
+            </tr>
+            <tr>
+              <th scope="row">6</th>
+              <td>Mishel</td>
+              <td>Rios</td>
+              <td>@mrl</td>
+            </tr>
+            <tr>
+              <th scope="row">7</th>
+              <td>Gabriela</td>
+              <td>Gonzáles</td>
+              <td>@ggv</td>
+            </tr>
+            <tr>
+              <th scope="row">8</th>
+              <td>Mark</td>
+              <td>Otto</td>
+              <td>@mdo</td>
+            </tr>
+            <tr>
+              <th scope="row">9</th>
+              <td>Pamela</td>
+              <td>Reyes</td>
+              <td>@prr</td>
+            </tr>
+            <tr>
+              <th scope="row">10</th>
+              <td>Vanessa</td>
+              <td>Ramirez</td>
+              <td>@vrv</td>
+            </tr>
+            <tr>
+              <th scope="row">11</th>
+              <td>Fernanda</td>
+              <td>Delgado</td>
+              <td>@fda</td>
+            </tr>
+             <tr>
+              <th scope="row">12</th>
+              <td>Fiorella</td>
+              <td>Peña</td>
+              <td>@fpa</td>
+            </tr>
+             <tr>
+              <th scope="row">13</th>
+              <td>Isaias</td>
+              <td>Yalta</td>
+              <td>@ivy</td>
+            </tr>
+             <tr>
+              <th scope="row">14</th>
+              <td>Melita</td>
+              <td>Córdova</td>
+              <td>@mcv</td>
+            </tr>
+             <tr>
+              <th scope="row">15</th>
+              <td>Sharon</td>
+              <td>Grandéz</td>
+              <td>@sgi</td>
+            </tr>
+            <tr>
+              <th scope="row">16</th>
+              <td>Celeste</td>
+              <td>Orihuela</td>
+              <td>@cov</td>
+            </tr>
+             <tr>
+              <th scope="row">17</th>
+              <td>Ariana</td>
+              <td>Sanchéz</td>
+              <td>@asz</td>
+            </tr>
+             <tr>
+              <th scope="row">18</th>
+              <td>Anais</td>
+              <td>Carranza</td>
+              <td>@anc</td>
+            </tr>
+             <tr>   
+              <th scope="row">19</th>
+              <td>Thalia</td>
+              <td>Burga</td>
+              <td>@thb</td>
+            </tr>
+              <tr>
+                <th scope="row">20</th>
+                <td>Gustavo</td>
+                <td>Rios</td>
+                <td>@grs</td>
+              </tr>
+              <tr>
+                <th scope="row">21</th>
+                <td>Ariana</td>
+                <td>Gonzáles</td>
+                <td>@agp</td>
+              </tr>
+              <tr>
+                <th scope="row">22</th>
+                <td>Andrés</td>
+                <td>Villacorta</td>
+                <td>@avf</td>
+              </tr>
+              <tr>
+                <th scope="row">23</th>
+                <td>Mia</td>
+                <td>Sanchéz</td>
+                <td>@msz</td>
+              </tr>
+              <tr>
+                <th scope="row">24</th>
+                <td>Alondra</td>
+                <td>Cisneros</td>
+                <td>@acr</td>
+              </tr>
+               <tr>
+                <th scope="row">25</th>
+                <td>Valentina</td>
+                <td>Rios</td>
+                <td>@vrs</td>
+              </tr>
+               <tr>
+                <th scope="row">26</th>
+                <td>Kiara</td>
+                <td>Alberca</td>
+                <td>@kac</td>
+              </tr>
+               <tr>
+                <th scope="row">27</th>
+                <td>Brandon</td>
+                <td>Gómez</td>
+                <td>@bgm</td>
+              </tr>
+               <tr>
+                <th scope="row">28</th>
+                <td>Valeria</td>
+                <td>Rios</td>
+                <td>@vrs</td>
+              </tr>
+               <tr>
+                <th scope="row">29</th>
+                <td>Alexa</td>
+                <td>Cisneros</td>
+                <td>@acr</td>
+              </tr>
+               <tr>
+                <th scope="row">30</th>
+                <td>Keyla</td>
+                <td>Zamora</td>
+                <td>@kza</td>
+              </tr>
+              <tr>
+                <th scope="row">31</th>
+                <td>Simone</td>
+                <td>Rios</td>
+                <td>@srr</td>
+              </tr>
+                <tr>
+                  <th scope="row">32</th>
+                  <td>Elizabeth</td>
+                  <td>Yngue</td>
+                  <td>@ely</td>
+                </tr>
+                 <tr>
+                  <th scope="row">33</th>
+                  <td>Alexandra</td>
+                  <td>Fernández</td>
+                  <td>@aff</td>
+                </tr>
+                 <tr>
+                  <th scope="row">34</th>
+                  <td>Cristina</td>
+                  <td>Roma</td>
+                  <td>@crr</td> 
+                </tr>
+                <tr>
+                  <th scope="row">35</th>
+                  <td>Aldo</td>
+                  <td>Sanchéz</td>
+                  <td>@asz</td> 
+                </tr>
+                  <tr>
+                    <th scope="row">36</th>
+                    <td>Gloria</td>
+                    <td>Ramirez</td>
+                    <td>@grm</td>
+                  </tr>
+                   <tr> 
+                    <th scope="row">37</th>
+                    <td>Deyfilia</td>
+                    <td>Rios</td>
+                    <td>@drr</td>
+                  </tr>
+                    <tr>
+                      <th scope="row">38</th>
+                      <td>Verónica</td>
+                      <td>López</td>
+                      <td>@vlp</td>
+                    </tr>
+                      <tr>
+                        <th scope="row">39</th>
+                        <td>Diego</td>
+                        <td>Saavedra</td>
+                        <td>@dss</td>
+                      </tr>
+                        <tr> 
+                          <th scope="row">40</th>
+                          <td>Elena</td>
+                          <td>Zumba</td>
+                          <td>@elz</td>
+                        </tr>
+                        <tr> 
+                          <th scope="row">41</th>
+                          <td>Tuco</td>
+                          <td>Lozano</td>
+                          <td>@tlo</td>
+                        </tr>
+                          <tr> 
+                            <th scope="row">42</th>
+                            <td>Ana</td>
+                            <td>Tello</td>
+                            <td>@att</td>
+                          </tr>
+                          <tr> 
+                            <th scope="row">43</th>
+                            <td>Pamela</td>
+                            <td>Cisneros</td>
+                            <td>@pnc</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">44</th>
+                            <td>Antonella</td>
+                            <td>Reyes</td>
+                            <td>@ary</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">45</th>
+                            <td>Teresa</td>
+                            <td>Pereyra</td>
+                            <td>@TPT</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">46</th>
+                            <td>Nimer</td>
+                            <td>Fasando</td>
+                            <td>@nfa</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">47</th>
+                            <td>Dalmace</td>
+                            <td>Rios</td>
+                            <td>@drd</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">48</th>
+                            <td>Sergio</td>
+                            <td>Valladares</td>
+                            <td>@vss</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">49</th>
+                            <td>Cristian</td>
+                            <td>Osorio</td>
+                            <td>@cop</td>
+                          </tr>
+                          <tr>  
+                            <th scope="row">50</th>
+                            <td>Fabio</td>
+                            <td>Amasifuen</td>
+                            <td>@fam</td>
+                          </tr>
+                          
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+  </main>
+  <footer class="bg-info text-white text-center p-3">
+    <div>
+      <p>
+        &copy; 2026 PÁGINA WEB - Company.Rios - Copyright@JamesRS20
+      </p>
+      <p>
+        TODOS LOS DERECHOS RESERVADOS AL AUTOR
+      </p>
+    </div>
+  </footer>
+</body>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    // Inicializar DataTable
+    $('#tablaEjemplo').DataTable({
+      "pageLength": 10, // Cantidad de registros por página
+      "language": {
+        "url": "//cdn.datatables.net/plug-ins/1.13.6/i18n/es-ES.json" // Traducción al español
+      },
+      "columnDefs": [
+        { "orderable": false, "targets": 3 } // Desactivar ordenamiento en la columna de acciones
+      ],
+      "dom": '<"d-flex justify-content-between align-items-center mb-3"lf>rt<"d-flex justify-content-between align-items-center mt-3"ip>'
+    });
+  });
+
+</script>
+
+</html>

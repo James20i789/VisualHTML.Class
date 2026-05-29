@@ -1,0 +1,32 @@
+html, body {
+    height: 100%;
+    
+}
+
+.bg-info{
+    background-color: #023052 !important;    
+    
+}
+
+.nav-link, .navbar-brand{
+    color: #ffcc00 !important;
+}
+
+.nav-link:hover{
+    color: #ffffff !important;
+}
+
+.btn-outline-success{
+    color: #ffcc00 !important;
+    border-color: #ffcc00 !important;
+}
+
+.btn-outline-success:hover{
+    background-color: #ffcc00 !important;
+    color: #023052 !important;
+}
+.card-header{
+    background-color: #054e80 !important;
+    color: white !important;
+    font-size: 20px !important;
+}
