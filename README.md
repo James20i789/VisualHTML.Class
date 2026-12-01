@@ -1,7 +1,8 @@
 ## Hecho por
 
 <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
-            © 2026 **James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)  · Desarrollo - Segmentos VISUAL en HTML.
+
+ © 2026 **James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)  · Desarrollo - Segmentos VISUAL en HTML.
 
 - **Usuario y perfil de GitHub** · [@James20i789](https://github.com/James20i789)
 - **Biografía pública** · Programador en desarrollo
