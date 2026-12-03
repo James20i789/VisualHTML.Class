@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro de práctica · VisualHTML.Class</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/account.js"></script>
+</head>
+<body>
+  <!-- site-header -->
+  <main id="contenido" class="shell page" tabindex="-1">
+    <h1>Registro de práctica</h1>
+    <p class="lead">Crea un perfil con un alias inventado. El registro se guarda en este navegador.</p>
+    <section class="panel form-panel" aria-labelledby="titulo-perfil">
+      <h2 id="titulo-perfil">Crear un perfil</h2>
+      <noscript><p>Activa JavaScript para registrar perfiles de práctica.</p></noscript>
+      <form id="account-form" data-mode="register">
+        <fieldset disabled>
+          <label for="alias">Alias de práctica</label>
+          <input id="alias" required maxlength="24" aria-describedby="alias-hint" autocomplete="off" autocapitalize="none" spellcheck="false">
+          <p class="hint" id="alias-hint">Usa de 3 a 24 letras sin tilde, números, guiones o guiones bajos.</p>
+          <button class="button" type="submit">Registrar alias</button>
+        </fieldset>
+      </form>
+      <p class="status" id="account-status" role="status"></p>
+      <p>¿Ya tienes un perfil? <a id="go-to-login" href="login.html">Ir al acceso de práctica</a></p>
+    </section>
+  </main>
+  <!-- site-footer -->
+</body>
+</html>

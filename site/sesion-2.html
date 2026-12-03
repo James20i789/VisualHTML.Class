@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sesión 2 · JavaScript · VisualHTML.Class</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/primitivos.js"></script>
+</head>
+<body>
+  <!-- site-header -->
+  <main id="contenido" class="shell page" tabindex="-1">
+    <h1>Sesión 2 · JavaScript</h1>
+    <p class="lead">Compara los siete tipos primitivos con valores de ejemplo.</p>
+    <section class="panel form-panel" aria-labelledby="titulo-tipos">
+      <h2 id="titulo-tipos">Tipos primitivos</h2>
+      <noscript><p>Activa JavaScript para ejecutar los ejemplos de tipos primitivos.</p></noscript>
+      <label for="tipo">Tipo de dato</label>
+      <select id="tipo" disabled>
+        <option value="string">String</option>
+        <option value="number">Number</option>
+        <option value="boolean">Boolean</option>
+        <option value="undefined">Undefined</option>
+        <option value="null">Null</option>
+        <option value="symbol">Symbol</option>
+        <option value="bigint">BigInt</option>
+      </select>
+      <dl class="example" aria-live="polite">
+        <dt>Valor</dt>
+        <dd><code id="value">—</code></dd>
+        <dt>Resultado de <code>typeof</code></dt>
+        <dd><code id="result">—</code></dd>
+      </dl>
+      <p id="explanation"></p>
+    </section>
+  </main>
+  <!-- site-footer -->
+</body>
+</html>

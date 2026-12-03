@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sesión 6 · Bootstrap · VisualHTML.Class</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/tabla.js"></script>
+</head>
+<body>
+  <!-- site-header -->
+  <main id="contenido" class="shell page" tabindex="-1">
+    <h1>Sesión 6 · Bootstrap</h1>
+    <p class="lead">Practica con un carrusel y una tabla de inventario ficticio.</p>
+    <section class="section" aria-labelledby="titulo-carrusel">
+      <h2 id="titulo-carrusel">Carrusel</h2>
+      <div id="carrusel" class="carousel slide lesson-carousel" role="region" aria-label="Ejemplos del catálogo">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/media/laptop.webp" class="d-block w-100" alt="Laptop sobre un escritorio" width="960" height="640">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/media/phone.webp" class="d-block w-100" alt="Teléfono junto a un teclado" width="960" height="640">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/media/television.webp" class="d-block w-100" alt="Televisor en una sala" width="960" height="640">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Imagen anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente imagen</span>
+        </button>
+      </div>
+    </section>
+    <section class="section panel" aria-labelledby="titulo-tabla">
+      <h2 id="titulo-tabla">Inventario de práctica</h2>
+      <p>Las filas que agregues duran hasta que recargues la página.</p>
+      <noscript><p>Activa JavaScript para agregar filas y explorar el inventario.</p></noscript>
+      <form id="inventory-form">
+        <fieldset class="inventory-fields" disabled>
+          <div>
+            <label for="articulo">Artículo ficticio</label>
+            <input id="articulo" required maxlength="60" autocomplete="off">
+          </div>
+          <div>
+            <label for="categoria">Categoría</label>
+            <select id="categoria">
+              <option>Accesorios</option>
+              <option>Computación</option>
+              <option>Multimedia</option>
+            </select>
+          </div>
+          <button type="submit" class="button">Agregar fila</button>
+        </fieldset>
+      </form>
+      <p id="inventory-status" class="status" role="status"></p>
+      <div class="table-controls">
+        <div>
+          <label for="buscar">Buscar en el inventario</label>
+          <input id="buscar" type="search" disabled>
+        </div>
+        <div>
+          <label for="orden">Ordenar por</label>
+          <select id="orden" disabled>
+            <option value="insertion">Orden de registro</option>
+            <option value="name">Artículo</option>
+            <option value="category">Categoría</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="table lesson-table">
+          <caption class="visually-hidden">Artículos del inventario de práctica</caption>
+          <thead><tr><th scope="col">Artículo</th><th scope="col">Categoría</th></tr></thead>
+          <tbody id="inventory-rows"></tbody>
+        </table>
+      </div>
+      <p id="inventory-count" role="status"></p>
+      <div class="actions" aria-label="Paginación del inventario" role="group">
+        <button class="button secondary" id="anterior" type="button" disabled>Anterior</button>
+        <button class="button secondary" id="siguiente" type="button" disabled>Siguiente</button>
+      </div>
+    </section>
+  </main>
+  <!-- site-footer -->
+</body>
+</html>

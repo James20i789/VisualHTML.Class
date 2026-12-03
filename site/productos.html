@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo y carrito de demostración de VisualHTML.Class.">
+  <title>Productos · VisualHTML.Class</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/catalog.js"></script>
+</head>
+<body>
+  <!-- site-header -->
+  <main id="contenido" class="shell page" tabindex="-1">
+    <h1>Catálogo de productos</h1>
+    <p class="lead">Agrega productos y calcula el total en soles. El carrito se guarda en este navegador.</p>
+    <noscript><p>Activa JavaScript para usar el carrito de demostración.</p></noscript>
+    <div class="card-grid catalog">
+      <article class="product panel" data-product="laptop" data-price="450000">
+        <img src="assets/media/laptop.webp" alt="" width="960" height="640">
+        <div class="product-content">
+          <h2>Laptop de alto rendimiento</h2>
+          <p>Equipo portátil para tareas exigentes.</p>
+          <p class="price">S/ 4,500.00</p>
+          <button class="button" type="button" data-add disabled>Añadir <span class="visually-hidden">laptop</span> al carrito</button>
+        </div>
+      </article>
+      <article class="product panel" data-product="smartphone" data-price="560000">
+        <img src="assets/media/phone.webp" alt="" width="960" height="640">
+        <div class="product-content">
+          <h2>Smartphone Pro</h2>
+          <p>Teléfono con cámara avanzada.</p>
+          <p class="price">S/ 5,600.00</p>
+          <button class="button" type="button" data-add disabled>Añadir <span class="visually-hidden">smartphone</span> al carrito</button>
+        </div>
+      </article>
+      <article class="product panel" data-product="televisor" data-price="350000">
+        <img src="assets/media/television.webp" alt="" width="960" height="640">
+        <div class="product-content">
+          <h2>Smart TV de 55 pulgadas</h2>
+          <p>Pantalla para películas, series y juegos.</p>
+          <p class="price">S/ 3,500.00</p>
+          <button class="button" type="button" data-add disabled>Añadir <span class="visually-hidden">televisor</span> al carrito</button>
+        </div>
+      </article>
+    </div>
+    <section class="section panel" aria-labelledby="titulo-carrito">
+      <h2 id="titulo-carrito" tabindex="-1">Carrito</h2>
+      <p>Simulación sin compras ni pagos.</p>
+      <p class="status" id="cart-status" role="status"></p>
+      <p id="cart-empty">El carrito está vacío.</p>
+      <ul class="cart-items" id="cart-items"></ul>
+      <p id="cart-total" class="price"></p>
+      <button class="button secondary" id="cart-clear" type="button" hidden>Vaciar carrito</button>
+    </section>
+  </main>
+  <!-- site-footer -->
+</body>
+</html>
