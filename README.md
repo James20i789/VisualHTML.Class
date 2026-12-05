@@ -28,7 +28,7 @@ Abre [localhost:5501](http://localhost:5501).
     </td>
     <td valign="middle">
       <strong><code> JamesRios</code></strong><br>
-      Programador en formación | <strong> prácticas de VisualHTML.Class - LABORATORIO.. </strong>.
+      Programador en formación | <strong> Prácticas de VisualHTML.ClassLab - LABORATORIO </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
